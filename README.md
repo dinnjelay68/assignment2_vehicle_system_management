@@ -69,7 +69,7 @@ Or in IntelliJ IDEA: open the project and run `Main.java`.
 
 ## D. Screenshots
 
-![Program output](docs/screenshots/run.png)
+![Program output](docs/screenshots/run.pn
 
 The output shows each vehicle starting and stopping its engine, the motorcycle without a driver ("Driver: unassigned"), the driver being reassigned, the driver list, and the age of each vehicle.
 
