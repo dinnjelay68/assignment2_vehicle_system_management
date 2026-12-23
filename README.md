@@ -49,16 +49,9 @@ Each subclass constructor first calls `super(brand, model, year)`, so the common
 - Fields: `name`, `licenseNumber` (private)
 - Method: `displayDriverInfo()`
 - **Composition:** every `Vehicle` has a `Driver` field
-- **Aggregation:** drivers are created in `Main` and passed with `setDriver()`. Aruzhan drives both the car and the motorcycle, so one driver is linked to several vehicles and exists independently of them
-
-### Access modifiers
-- `private`: fields of the subclasses and `Driver`, and `driver` in `Vehicle`
-- `protected`: `brand`, `model`, `year`, so subclasses can use them directly
-- `public`: constructors and methods called from other classes
-- default (no modifier): `getAge()`, visible only inside the same package
+- **Aggregation:** drivers are created in `Main` and passed with `setDriver()`. Aruzhan drives both the car and the motorcycle, so one driver is linked to several vehicles and exists independently of them.
 
 ## C. How to Compile and Run
-
 ```
 cd src
 javac *.java
@@ -69,7 +62,8 @@ Or in IntelliJ IDEA: open the project and run `Main.java`.
 
 ## D. Screenshots
 
-![Program output](docs/screenshots/run.png)
+<img width="797" height="1280" alt="run" src="https://github.com/user-attachments/assets/01dffe7e-7e67-4f40-9697-8c570c13ab59" />
+
 
 The output shows each vehicle starting and stopping its engine, the motorcycle without a driver ("Driver: unassigned"), the driver being reassigned, the driver list, and the age of each vehicle.
 
